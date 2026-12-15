@@ -1,0 +1,16 @@
+split,model,MAE,R2,spearman,top20_hit
+random,gradient_boosting,0.062,1.0,1.0,0.92
+random,linear_offsets,1.961,0.871,0.889,0.03
+random,random_forest,0.077,0.999,0.999,0.86
+absorber,gradient_boosting,0.977,0.811,0.93,0.314
+absorber,linear_offsets,2.229,0.331,0.731,0.093
+absorber,random_forest,1.119,0.742,0.92,0.35
+ETL,gradient_boosting,0.922,0.971,0.989,0.819
+ETL,linear_offsets,2.062,0.86,0.903,0.025
+ETL,random_forest,1.005,0.964,0.987,0.75
+HTL,gradient_boosting,0.448,0.906,0.958,0.825
+HTL,linear_offsets,2.081,0.827,0.877,0.062
+HTL,random_forest,0.475,0.903,0.956,0.85
+halide,gradient_boosting,5.725,-0.495,0.704,0.0
+halide,linear_offsets,4.038,0.332,0.793,0.0
+halide,random_forest,6.036,-0.631,0.601,0.0

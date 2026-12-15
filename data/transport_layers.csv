@@ -1,0 +1,17 @@
+layer,role,Eg_eV,chi_eV,eps,Nc_cm-3,Nv_cm-3,mu_n_cm2Vs,mu_p_cm2Vs,doping_cm-3,thickness_um,sources,agreement
+TiO2,ETL,3.2,4.0,9,2e+18,1.8e+19,20,10,9e+16,0.05,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2026 SI, d6ra01597b",Two sources agree
+SnO2,ETL,3.6,4.0,9,2.2e+18,1.8e+19,100,25,1e+17,0.05,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2026 SI, d6ra01597b",Two sources agree
+ZnO,ETL,3.3,4.0,9,3.7e+18,1.8e+19,100,25,1e+18,0.05,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2025, doi:10.1039/d5ra00607d",Two sources agree
+WS2,ETL,1.8,3.95,13.6,1e+18,2.4e+19,100,100,1e+18,0.05,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2025, doi:10.1039/d5ra07289a",chi 3.9-4.3 and Nc vary between papers; S1 values used
+SnS2,ETL,2.24,4.24,10,2.2e+18,1.8e+19,50,50,1e+18,0.05,"RSC Adv. 2025, doi:10.1039/d5ra07289a; Energy Adv. 2026, doi:10.1039/d5ya00233h",chi agrees; Eg 2.24 vs 2.42 eV between papers
+IGZO,ETL,3.05,4.16,10,5e+18,5e+18,15,0.1,1e+17,0.05,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2026 SI, d6ra01597b; RSC Adv. 2025, doi:10.1039/d5ra07289a",Three sources agree
+PCBM,ETL,2.0,3.9,3.9,2.5e+21,2.5e+21,0.2,0.2,1e+18,0.05,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2026 SI, d6ra01597b",eps 3.9 vs 9 in one paper
+ZnSe,ETL,2.7,4.09,10,1.8e+19,1.5e+18,50,20,1e+17,0.05,"Ghosh et al., RSC Adv. 14, 26437 (2024), doi:10.1039/d4ra05079g",Single source
+Spiro-OMeTAD,HTL,3.0,2.2,3.0,2.2e+18,1.8e+19,0.0021,0.00216,1e+18,0.2,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; arXiv:2505.09362",Two sources; chi 2.05-2.2 eV
+CuI,HTL,3.1,2.1,6.5,2.8e+19,1e+19,100,43.9,1e+18,0.1,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2025, doi:10.1039/d5ra07289a; RSC Adv. 2025, doi:10.1039/d5ra00607d; Energy Adv. 2026, doi:10.1039/d5ya00233h",Four sources agree
+Cu2O,HTL,2.2,3.4,7.5,2e+19,1e+19,200,80,1e+18,0.1,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2025, doi:10.1039/d5ra00607d; Energy Adv. 2026, doi:10.1039/d5ya00233h","Hole mobility differs (80, 86, 8600); 80 used"
+CuSCN,HTL,3.4,1.7,10,2.2e+19,1.8e+18,100,25,1e+18,0.1,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2025, doi:10.1039/d5ra07289a; arXiv:2505.09362",Eg 2.96-3.6 eV between papers
+NiO,HTL,3.8,1.46,10.7,2.8e+19,1e+19,12,2.8,1e+18,0.1,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2026 SI, d6ra01597b",Two sources agree
+MoO3,HTL,3.0,2.5,12.5,2.2e+18,1.8e+19,25,100,1e+18,0.1,"RSC Adv. 2026 SI, d6ra01597b; RSC Adv. 2025, doi:10.1039/d5ra00607d","Papers disagree (chi 2.3/2.5, eps 12.5/18); measured MoO3 chi is ~6.7 eV, so treat with caution"
+CBTS,HTL,1.9,3.6,5.4,2.2e+18,1.8e+19,30,10,1e+18,0.1,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2025, doi:10.1039/d5ra07289a; RSC Adv. 2025, doi:10.1039/d5ra00607d",Three sources agree (one paper uses 300/100 mobilities)
+P3HT,HTL,1.7,3.5,3.0,2e+21,2e+21,0.0018,0.0186,1e+18,0.1,"Hossain et al., RSC Adv. 12, 35002 (2022), doi:10.1039/d2ra06734j; RSC Adv. 2026 SI, d6ra01597b",Mobilities swapped with PEDOT:PSS in one source

@@ -1,0 +1,28 @@
+compound,Eg_eV,Eg_method,chi_estimate_eV,status,Eg_PBE_eV,me,mh,Nc_cm-3,Nv_cm-3,notes,sources
+Ba3AsBr3,1.52,HSE06+SOC,3.86,Ready,,0.645,0.436,1.3e+19,7.22e+18,,Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>
+Ba3AsCl3,1.6,HSE06+SOC,4.0,Ready,0.98,0.755,0.432,1.65e+19,7.12e+18,,"Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>; Islam et al., PCCP 27, 9429 (2025) <https://pubs.rsc.org/en/content/articlehtml/2025/cp/d4cp04812a>"
+Ba3AsI3,1.29,HSE06+SOC,3.75,Ready,,0.47,0.423,8.08e+18,6.9e+18,,Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>
+Ba3PBr3,1.6,HSE06+SOC,3.85,Ready,,0.594,0.417,1.15e+19,6.76e+18,,Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>
+Ba3PCl3,1.64,HSE06+SOC,4.02,Ready,0.927,0.705,0.38,1.49e+19,5.88e+18,,"Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>; Islam et al., PCCP 27, 9429 (2025) <https://pubs.rsc.org/en/content/articlehtml/2025/cp/d4cp04812a>"
+Ba3PI3,1.38,HSE06+SOC,3.74,Ready,,0.453,0.496,7.65e+18,8.76e+18,,Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>
+Ba3SbBr3,1.48,HSE06+SOC,3.82,Ready,,0.711,0.363,1.5e+19,5.49e+18,,Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>
+Ba3SbCl3,1.55,HSE06+SOC,3.96,Ready,0.996,0.691,0.36,1.44e+19,5.42e+18,,"Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>; Islam et al., PCCP 27, 9429 (2025) <https://pubs.rsc.org/en/content/articlehtml/2025/cp/d4cp04812a>"
+Ba3SbI3,1.3,HSE06+SOC,3.69,Ready,0.78,0.582,0.362,1.11e+19,5.46e+18,,"Adhikari et al. 2026 (arXiv:2604.01942) <https://arxiv.org/pdf/2604.01942>; Abdo et al., Nanomaterials 15, 1656 (2025) <https://www.mdpi.com/2079-4991/15/21/1656>"
+Ca3PI3,2.25,HSE06,3.57,Ready,1.37,0.548,0.644,1.02e+19,1.3e+19,,arXiv:2510.19029 (2025) <https://arxiv.org/html/2510.19029v1>
+Ca3SbI3,2.23,HSE06,3.48,Ready,1.37,0.561,0.497,1.05e+19,8.79e+18,,arXiv:2510.19029 (2025) <https://arxiv.org/html/2510.19029v1>
+Sr3AsI3,2.0,HSE06,3.52,Ready,1.26,0.514,0.569,9.25e+18,1.08e+19,,arXiv:2510.19029 (2025) <https://arxiv.org/html/2510.19029v1>
+Sr3PI3,2.02,HSE06,3.55,Ready,1.27,0.514,0.627,9.25e+18,1.25e+19,,arXiv:2510.19029 (2025) <https://arxiv.org/html/2510.19029v1>
+Sr3SbI3,2.08,HSE06,3.43,Ready,1.34,0.533,0.513,9.76e+18,9.22e+18,,arXiv:2510.19029 (2025) <https://arxiv.org/html/2510.19029v1>
+Ca3AsI3,1.4,HSE06 (suspect),3.96,Check,1.33,0.541,0.572,9.98e+18,1.09e+19,HSE06 1.40 eV conflicts with G0W0 2.88 eV in the same paper; recheck before use,arXiv:2510.19029 (2025) <https://arxiv.org/html/2510.19029v1>
+Ca3PBr3,2.47,HSE06+SOC,3.7,Gap only,1.64,,,,,No effective masses found,"Nemati et al., Scientia Iranica <https://scientiairanica.sharif.edu/article_24218_13056a2cf434cc1c88cb46854d6335ff.pdf>"
+Ca3SbBr3,2.27,TB-mBJ,3.7,Gap only,1.34,,,,,"TB-mBJ, not HSE06; no effective masses found",Ca3SbX3 pressure study (An-Najah) <https://staff.najah.edu/en/publications/17391/>
+Ca3SbCl3,2.57,TB-mBJ,3.73,Gap only,1.82,,,,,"TB-mBJ, not HSE06; no effective masses found",Ca3SbX3 pressure study (An-Najah) <https://staff.najah.edu/en/publications/17391/>
+Sr3AsBr3,2.3,HSE06,3.6,Gap only,1.522,,,,,HSE06; no effective masses found,"PCCP 26, 25890 (2024) <https://pubs.rsc.org/en/content/articlehtml/2024/cp/d4cp03286a>"
+Sr3AsCl3,2.47,HSE06,3.7,Gap only,1.65,,,,,HSE06; no effective masses found,"PCCP 26, 25890 (2024) <https://pubs.rsc.org/en/content/articlehtml/2024/cp/d4cp03286a>"
+Sr3PBr3,2.4,TB-mBJ,3.59,Gap only,1.55,,,,,"TB-mBJ, not HSE06; no effective masses found",Sr3PX3 pressure study (An-Najah) <https://staff.najah.edu/en/publications/16846/>
+Sr3PCl3,2.73,TB-mBJ,3.62,Gap only,1.7,,,,,"TB-mBJ, not HSE06; no effective masses found",Sr3PX3 pressure study (An-Najah) <https://staff.najah.edu/en/publications/16846/>
+Sr3SbBr3,2.3,TB-mBJ,3.54,Gap only,,,,,,"TB-mBJ, not HSE06; no effective masses found",Results in Engineering (2024) <https://doaj.org/article/8964d071a2a5431fa22f90ed1ecc407e>
+Ca3AsBr3,,,,Missing gap,,,,,,No band gap found,
+Ca3AsCl3,,,,Missing gap,,,,,,No band gap found,
+Ca3PCl3,,,,Missing gap,2.206,,,,,Only a PBE gap (2.21 eV) found,"Heliyon 10, e29144 (2024) <https://pmc.ncbi.nlm.nih.gov/articles/PMC11636901>"
+Sr3SbCl3,,,,Missing gap,1.72,,,,,Only a GGA gap (1.72 eV) found,Heliyon / PMC11365404 (2024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11365404/>

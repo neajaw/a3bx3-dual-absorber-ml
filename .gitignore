@@ -1,0 +1,12 @@
+# generated SCAPS inputs (reproduce with: python scaps/generate_devices.py)
+scaps/generated/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

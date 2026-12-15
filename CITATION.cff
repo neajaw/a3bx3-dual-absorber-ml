@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Band alignment, not band-gap pairing: an ML-assisted SCAPS-1D screen of A3BX3 dual-absorber solar cells"
+authors:
+  - family-names: Rakhine
+    given-names: Nea Jaw
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/neajaw/a3bx3-dual-absorber-ml"
+keywords:
+  - SCAPS-1D
+  - perovskite solar cells
+  - A3BX3
+  - dual absorber
+  - machine learning
+  - band alignment

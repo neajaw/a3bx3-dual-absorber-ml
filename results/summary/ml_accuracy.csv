@@ -1,0 +1,16 @@
+test,model,R2,MAE_pct,rank_corr
+Random 20%,Gradient boosting,1.0,0.06,1.0
+Random 20%,Physics baseline,0.87,1.96,0.89
+Random 20%,Random forest,1.0,0.08,1.0
+Unseen absorber,Gradient boosting,0.81,0.98,0.93
+Unseen absorber,Physics baseline,0.33,2.23,0.73
+Unseen absorber,Random forest,0.74,1.12,0.92
+Unseen ETL,Gradient boosting,0.97,0.92,0.99
+Unseen ETL,Physics baseline,0.86,2.06,0.9
+Unseen ETL,Random forest,0.96,1.0,0.99
+Unseen HTL,Gradient boosting,0.91,0.45,0.96
+Unseen HTL,Physics baseline,0.83,2.08,0.88
+Unseen HTL,Random forest,0.9,0.47,0.96
+Unseen halide,Gradient boosting,-0.49,5.72,0.7
+Unseen halide,Physics baseline,0.33,4.04,0.79
+Unseen halide,Random forest,-0.63,6.04,0.6
