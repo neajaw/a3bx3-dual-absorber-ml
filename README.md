@@ -9,7 +9,7 @@ A systematic SCAPS-1D screen of **5,760 lead-free dual-absorber devices** built 
 | Best simulated PCE is **27.4%**: Ba₃PCl₃ (top) / Ba₃PI₃ (bottom) with ZnO and NiO | `results/summary/top_devices.csv` |
 | Putting a wide-gap Sr or Ca compound on top does **not** help: median PCE is 7–15%, against 25.4% for Ba/Ba pairs | `results/summary/pairings.csv` |
 | The cause is a conduction-band barrier between the absorbers. Once electrons leaving the bottom layer face a positive step, median Jsc falls from about 27–33 to 8–14 mA/cm² | `results/summary/electron_barrier.csv` |
-| A valence-band barrier above about 0.4 eV at the bottom absorber / HTL interface collapses PCE; downhill steps cost nothing in this defect-free model | `results/summary/hole_barrier.csv` |
+| A valence-band barrier above about 0.55 eV at the bottom absorber / HTL interface collapses PCE (Ba/Ba devices: median about 24–25% at 0.45–0.55 eV, 11% at 0.55–0.6 eV, 2% above 0.6 eV); downhill steps cost nothing in this defect-free model | `results/summary/hole_barrier.csv` |
 | ML predicts unseen ETLs and HTLs well (R² 0.91–0.97) and an unseen absorber reasonably (R² 0.81), but fails on unseen chemistry (R² −3.0 when all iodides are held out) | `results/ml/metrics.csv`, `results/ml/r2_by_split.png` |
 | SCAPS failed to converge for 9% of devices, mostly SnO₂ devices with a conduction-band cliff at the ETL (only 42% of SnO₂ devices converged) | `results/summary/convergence.csv` |
 
